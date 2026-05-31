@@ -1,0 +1,6 @@
+{
+  "name": "Mnemonic",
+  "description": "Live Another Life. Remember the Past. Simulate the Future. Automate the Present.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
